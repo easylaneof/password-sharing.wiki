@@ -4,7 +4,9 @@
 _Parameters:_
 * None
 
-Returns: JSON with the session ID and status.
+_Returns (JSON):_ 
+* "id" - session ID
+* "message" - status message
 
 Example response:
 ```json
