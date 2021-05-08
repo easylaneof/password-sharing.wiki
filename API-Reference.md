@@ -57,8 +57,8 @@ Status codes:
 * 400 - "Bad Request"
 
 Error messages:
-* "Key error: id" - required field "id" not found
-* "Key error: password" - required field "password" not found
+* "Key Error: id" - required field "id" not found
+* "Key Error: password" - required field "password" not found
 * "Incorrect ID" - supplied "id" is incorrect
 * "Incorrect usage count" - supplied "max_uses" is incorrect
 * "Incorrect expiry time" - Either "expiry_hours" or "expiry_minutes" is incorrect
@@ -93,7 +93,7 @@ Status codes:
 * 400 - "Bad Request"
 
 Error messages:
-* "Key error: id" - required field "id" not found
-* "Key error: secret" - required field "secret" not found
+* "Key Error: id" - required field "id" not found
+* "Key Error: secret" - required field "secret" not found
 * "Incorrect ID" - supplied "id" is incorrect
 * "Incorrect secret" - supplied "secret" is incorrect
