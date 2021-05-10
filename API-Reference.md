@@ -95,5 +95,6 @@ Status codes:
 Error messages:
 * "Key Error: id" - required field "id" not found
 * "Key Error: secret" - required field "secret" not found
-* "Incorrect ID" - supplied "id" is incorrect
+* "Incorrect ID or the link has expired" - supplied "id" is 
+either incorrect or has expired
 * "Incorrect secret" - supplied "secret" is incorrect
