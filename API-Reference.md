@@ -35,7 +35,7 @@ Example request:
     "max_uses": 20,
     "expiry_hours": 2,
     "expiry_minutes": 10
-}`
+}
 ```
 
 _Returns (JSON):_
